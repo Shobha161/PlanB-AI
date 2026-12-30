@@ -1,0 +1,4 @@
+task_id,name,duration,deadline,deps,earliest_start
+T1,Design,4,20,,0
+T2,Build,8,5,T1,0
+T3,Test,5,36,T2,0

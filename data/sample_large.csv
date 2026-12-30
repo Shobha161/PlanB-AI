@@ -1,0 +1,11 @@
+task_id,name,duration,deadline,deps,earliest_start
+T1,Requirements,3,10,,0
+T2,Design,5,16,T1,0
+T3,Database,4,22,T2,0
+T4,Backend,8,34,T2;T3,0
+T5,Frontend,7,34,T2,0
+T6,Integration,4,42,T4;T5,0
+T7,Testing,6,50,T6,0
+T8,Documentation,4,52,T2,0
+T9,Training,3,56,T7;T8,0
+T10,Release,2,60,T9,0

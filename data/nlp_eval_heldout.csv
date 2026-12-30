@@ -1,0 +1,11 @@
+text,kind,task_id,amount,start,end,until
+Build is running behind by 2 hours,EXTEND_DURATION,T2,2,,,
+The Docs will need another 3 hours,EXTEND_DURATION,T4,3,,,
+Testing is going to take 4 hours more than planned,EXTEND_DURATION,T3,4,,,
+Review cannot begin before hour 30,DELAY_START,T5,,,,30
+The Design work is held up for 5 hours,DELAY_START,T1,5,,,
+I have a dentist appointment from hour 16 to hour 18,BLOCK_TIME,,,16,18,
+Power cut from hour 6 to hour 9,BLOCK_TIME,,,6,9,
+I am away for 3 hours at hour 12,BLOCK_TIME,,3,12,15,
+Can we get lunch at hour 12,UNKNOWN,,,,,
+The Build now takes ten hours,SET_DURATION,T2,10,,,
